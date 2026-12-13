@@ -1,0 +1,16 @@
+{
+  "name": "共投社 · 去中心化财团协作平台",
+  "short_name": "共投社",
+  "description": "发起投资项目、加入项目、共同投票决定管理人/招聘/规划，资金链上流转不经平台",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
